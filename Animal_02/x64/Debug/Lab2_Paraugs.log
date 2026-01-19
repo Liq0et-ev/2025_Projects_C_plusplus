@@ -1,0 +1,20 @@
+﻿  ZooAnimal.cpp
+C:\Users\User\source\repos\Animal_02\ZooAnimal.h(15,11): error C2660: 'Animal::SetAttributes': function does not take 4 arguments
+C:\Users\User\source\repos\Animal_02\Animal.h(21,7): message : see declaration of 'Animal::SetAttributes'
+C:\Users\User\source\repos\Animal_02\ZooAnimal.h(15,11): message : while trying to match the argument list '(std::string, std::string, std::string, unsigned int)'
+C:\Users\User\source\repos\Animal_02\ZooAnimal.cpp(12,34): error C2065: 'Seats': undeclared identifier
+  Animal.cpp
+  Test.cpp
+C:\Users\User\source\repos\Animal_02\ZooAnimal.h(15,11): error C2660: 'Animal::SetAttributes': function does not take 4 arguments
+C:\Users\User\source\repos\Animal_02\Animal.h(21,7): message : see declaration of 'Animal::SetAttributes'
+C:\Users\User\source\repos\Animal_02\ZooAnimal.h(15,11): message : while trying to match the argument list '(std::string, std::string, std::string, unsigned int)'
+C:\Users\User\source\repos\Animal_02\Test.cpp(6,13): warning C4326: return type of 'main' should be 'int' instead of 'void'
+C:\Users\User\source\repos\Animal_02\Test.cpp(18,15): error C2660: 'Animal::SetAttributes': function does not take 4 arguments
+C:\Users\User\source\repos\Animal_02\Animal.h(21,7): message : see declaration of 'Animal::SetAttributes'
+C:\Users\User\source\repos\Animal_02\Test.cpp(18,15): message : while trying to match the argument list '(const char [1], const char [1], const char [1], int)'
+C:\Users\User\source\repos\Animal_02\Test.cpp(19,15): error C2660: 'Animal::SetAttributes': function does not take 4 arguments
+C:\Users\User\source\repos\Animal_02\Animal.h(21,7): message : see declaration of 'Animal::SetAttributes'
+C:\Users\User\source\repos\Animal_02\Test.cpp(19,15): message : while trying to match the argument list '(const char [1], const char [1], const char [1], int)'
+C:\Users\User\source\repos\Animal_02\Test.cpp(33,29): error C2661: 'Animal::Animal': no overloaded function takes 4 arguments
+C:\Users\User\source\repos\Animal_02\Test.cpp(33,29): message : while trying to match the argument list '(const char [12], const char [9], const char [4], int)'
+  Generating Code...
